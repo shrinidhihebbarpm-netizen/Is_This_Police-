@@ -1,6 +1,6 @@
 # Is This Really the Police?
 
-**Live App:** [https://ais-pre-bpp4qgm2dy6rlsuyctiwq2-955231521261.asia-southeast1.run.app](https://ais-pre-bpp4qgm2dy6rlsuyctiwq2-955231521261.asia-southeast1.run.app)
+**Live App:** [https://the-protector.ai.studio](https://the-protector.ai.studio)
 
 An AI-powered, live fraud-safety web app built for the **PromptWars Fraud Shield** challenge — targeting **THE HOOK** stage of **digital arrest, fake police/CBI/ED/customs, courier drugs, TRAI SIM-block, and bank KYC scams** in India.
 
