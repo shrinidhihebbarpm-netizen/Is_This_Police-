@@ -1,0 +1,6 @@
+{
+  "name": "Is This Really the Police?",
+  "description": "Live AI fraud-safety checker that helps elderly and non-technical people in India spot and stop digital arrest, fake police, CBI, customs, courier, and bank KYC scams before money or data is lost.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

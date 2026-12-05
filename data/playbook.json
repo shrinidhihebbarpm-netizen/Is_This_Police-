@@ -1,0 +1,9 @@
+{
+  "script":"DIGITAL_ARREST",
+  "stages":[
+    {"n":1,"name":"Bait","tells":["parcel seized","courier","SIM blocked","TRAI","Aadhaar misuse"],"nextDemand":"You'll be 'transferred' to a police or CBI officer."},
+    {"n":2,"name":"Fake authority","tells":["CBI","ED","Mumbai police","narcotics","FIR","case number","video call"],"nextDemand":"They will say you are under 'digital arrest' and must stay on video."},
+    {"n":3,"name":"Isolation","tells":["don't tell anyone","stay on call","confidential","national secret","don't disconnect"],"nextDemand":"They will ask for your bank details and balances to 'check' your money."},
+    {"n":4,"name":"Money grab","tells":["safe account","RBI account","verification","bail","fine","transfer","refund after"],"nextDemand":"They will make you transfer money now and promise to return it after 'verification'. It will never come back."}
+  ]
+}

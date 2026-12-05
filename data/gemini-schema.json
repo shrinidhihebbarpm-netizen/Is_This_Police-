@@ -1,0 +1,16 @@
+{
+  "type":"OBJECT",
+  "properties":{
+    "claims":{"type":"ARRAY","items":{"type":"OBJECT","properties":{
+      "quote":{"type":"STRING","description":"Exact words the caller used"},
+      "ruleId":{"type":"STRING","description":"Matching id from rules.json, or NONE"},
+      "verdict":{"type":"STRING","enum":["FALSE","SUSPICIOUS","UNVERIFIED"]}
+    },"required":["quote","ruleId","verdict"]}},
+    "stage":{"type":"INTEGER","description":"Current playbook stage 1-4, 0 if not this scam"},
+    "riskLevel":{"type":"STRING","enum":["SAFE","CAUTION","DANGER"]},
+    "nextDemand":{"type":"STRING"},
+    "sayThis":{"type":"STRING","description":"One calm sentence the user can say to end the call safely"},
+    "familySummary":{"type":"STRING","description":"Two plain sentences to send to a family member"}
+  },
+  "required":["claims","stage","riskLevel","nextDemand","sayThis","familySummary"]
+}
